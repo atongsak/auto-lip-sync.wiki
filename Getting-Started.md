@@ -1,8 +1,8 @@
 ## Contents
-1. [Requirements](https://github.com/atongsak/auto-lip-sync/wiki/_new#requirements)
-2. [Install System Dependencies](https://github.com/atongsak/auto-lip-sync/wiki/_new#install-system-dependencies)
-3. [Install the Add-on](https://github.com/atongsak/auto-lip-sync/wiki/_new#install-the-add-on)
-4. [Verify Installation](https://github.com/atongsak/auto-lip-sync/wiki/Getting-Started/_new#verify-installation)
+1. [Requirements](https://github.com/atongsak/auto-lip-sync/wiki/Getting-Started#requirements)
+2. [Install System Dependencies](https://github.com/atongsak/auto-lip-sync/wiki/Getting-Started#install-system-dependencies)
+3. [Install the Add-on](https://github.com/atongsak/auto-lip-sync/wiki/Getting-Started#install-the-add-on)
+4. [Verify Installation](https://github.com/atongsak/auto-lip-sync/wiki/Getting-Started#verify-installation)
 
 ## Requirements
 * Blender **5.0+**
