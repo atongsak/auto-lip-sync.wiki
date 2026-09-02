@@ -27,7 +27,7 @@ In Auto Lip Sync, pose assets are used to represent the different mouth shapes (
 
 _Example of mouth poses for “er,” “ee,” and “oo.”_
 
-Auto Lip Sync currently supports two predefined viseme sets for English: Microsoft’s 22-viseme set and Meta’s 15-viseme set. The 22-viseme set provides more mouth shape variations and can produce more detailed lip sync, while the 15-viseme set uses fewer poses and may be more practical for simpler facial rigs. 
+Auto Lip Sync currently supports two predefined viseme sets for English: [Microsoft’s 22-viseme set](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-speech-synthesis-viseme?tabs=visemeid&pivots=programming-language-python#map-phonemes-to-visemes) and [Meta’s 15-viseme set](https://developers.meta.com/horizon/documentation/unity/audio-ovrlipsync-viseme-reference/#animated-example). The 22-viseme set provides more mouth shape variations and can produce more detailed lip sync, while the 15-viseme set uses fewer poses and may be more practical for simpler facial rigs. 
 
 The 15-viseme set is also compatible with the 22-viseme set: if you've already created pose assets for all 22 Microsoft visemes, you can reuse the appropriate poses for Meta’s 15-viseme set rather than creating a separate set of poses.
 
@@ -41,7 +41,7 @@ When creating mouth pose assets for a character rig, use the documentation for y
 > It's recommended to use the same set of pose bones for each mouth pose to ensure all relevant controls receive keyframes during Auto Lip Sync generation. Otherwise, some bones may inconsistently receive keyframes, causing existing animation on those bones to persist between poses and produce unexpected results.
 
 #### Helpful Resources
-The animation workflow that inspired Auto Lip Sync is based on Joey Carlino’s approach to lip syncing, in which pose assets are manually keyframed by ear. His videos provide a helpful introduction to this workflow, as well as character animation techniques and working with the Pose Library in Blender:
+The animation workflow that inspired Auto Lip Sync is based on Joey Carlino’s approach to lip syncing, in which pose assets are manually keyframed by ear. His videos provide a helpful introduction to this workflow, as well as character animation tips in Blender:
 
 * [How I animate my characters - Joey Carlino](https://youtu.be/d2W5YEZVV8w?si=miKTfzDLXslETrZC)
 * [Character animation for impatient people - Joey Carlino](https://youtu.be/GAIZkIfXXjQ?si=ecyUxwm2aohV9Kcj)
@@ -55,7 +55,10 @@ For beta testers, I’ve provided a Blender file containing Blender Studio’s S
 
 The file also includes a workspace configured for the lip sync workflow, with the Action Editor, Video Sequencer, Asset Browser, Info Editor, and Properties Editor arranged for easy access.
 
-The Video Sequencer and Action Editor are also configured to synchronize their visible ranges using View > Sync Visible Range. This allows you to scrub through the animation and audio together, making it easier to see which poses are being applied at each point in the dialogue.
+The Video Sequencer and Action Editor are also configured to synchronize their visible ranges using **View > Sync Visible Range**. This allows you to scrub through the animation and audio together, making it easier to see which poses are being applied at each point in the dialogue.
+
+<img width="500" alt="beta_file" src="https://github.com/user-attachments/assets/e37031d4-2788-4167-8a4e-7b6f5293db5d" />
+
 
 ## Configure Auto Lip Sync
 In this section, we’ll configure Auto Lip Sync and prepare it to generate lip sync animation.
