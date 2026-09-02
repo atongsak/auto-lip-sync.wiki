@@ -37,7 +37,7 @@ brew install ffmpeg
 1. Download the latest Auto Lip Sync ZIP archive for your operating system from the [Releases](https://github.com/atongsak/auto-lip-sync/releases) page.
 2. In Blender 5.0 or later, open **Edit -> Preferences -> Add-ons**, click the dropdown icon (▼) in the top right corner, select **Install from Disk...**, and choose the downloaded ZIP file. 
 
-Installing the add-on into Blender may take a few moments since the add-on bundles several Python dependencies as wheels that Blender extracts. Once that’s finished, you can see the Auto Lip Sync panel in the 3D Viewport Editor on the right side. 
+Installing the add-on into Blender may take a few moments since the add-on bundles several Python dependencies as wheels that Blender extracts. Once that’s finished, you'll be able to see Auto Lip Sync on the right side of the 3D Viewport Editor.
 
 ## Verify Installation
 The Auto Lip Sync add-on contains three panels. The first is the Dependency Checker, which verifies that FFmpeg, eSpeak NG, and the bundled Python dependencies for CPU inference are installed correctly. If FFmpeg or eSpeak NG are not indicated as being installed with a checkmark, close Blender, retry installing system dependencies, and reopen Blender. 
