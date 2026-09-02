@@ -57,7 +57,7 @@ The file also includes a workspace configured for the lip sync workflow, with th
 
 The Video Sequencer and Action Editor are also configured to synchronize their visible ranges using **View > Sync Visible Range**. This allows you to scrub through the animation and audio together, making it easier to see which poses are being applied at each point in the dialogue.
 
-<img width="850" alt="beta_file" src="https://github.com/user-attachments/assets/283f998f-62d8-44c3-9acf-196762d743f1" />
+
 
 ## Configure Auto Lip Sync
 In this section, we’ll configure Auto Lip Sync and prepare it to generate lip sync animation.
