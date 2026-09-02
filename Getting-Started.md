@@ -2,6 +2,7 @@
 1. [Requirements](https://github.com/atongsak/auto-lip-sync/wiki/_new#requirements)
 2. [Install System Dependencies](https://github.com/atongsak/auto-lip-sync/wiki/_new#install-system-dependencies)
 3. [Install the Add-on](https://github.com/atongsak/auto-lip-sync/wiki/_new#install-the-add-on)
+4. [Verify Installation](https://github.com/atongsak/auto-lip-sync/wiki/Getting-Started/_edit#verify-installation)
 
 ## Requirements
 * Blender **5.0+**
@@ -38,8 +39,9 @@ brew install ffmpeg
 
 Installing the add-on into Blender may take a few moments since the add-on bundles several Python dependencies as wheels that Blender extracts. Once that’s finished, you can see the Auto Lip Sync panel in the 3D Viewport Editor on the right side. 
 
-The Auto Lip Sync panel contains three sections. The first is the Dependency Checker, which verifies that FFmpeg, eSpeak NG, and the required CPU Python dependencies are installed correctly. If FFmpeg or eSpeak NG are not indicated as being installed with a checkmark, close Blender, retry installing system dependencies, and reopen Blender. 
+## Verify Installation
+The Auto Lip Sync add-on contains three panels. The first is the Dependency Checker, which verifies that FFmpeg, eSpeak NG, and the bundled Python dependencies for CPU inference are installed correctly. If FFmpeg or eSpeak NG are not indicated as being installed with a checkmark, close Blender, retry installing system dependencies, and reopen Blender. 
 
-Once the dependency checker shows that everything is installed correctly, we're ready to set up the pose-based rig that Auto Lip Sync will use.
+Once the dependency checker indicates that everything is installed correctly, we're ready to start using Auto Lip Sync.
 
 <img width="350" alt="Screenshot 2026-09-01 at 9 03 52 PM" src="https://github.com/user-attachments/assets/a9e4dad6-86fb-495a-89f5-09b8c231812a" />
