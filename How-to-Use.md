@@ -1,19 +1,19 @@
 ## Contents
-1. Prepare a Pose-Based Rig
-    1. Understanding Pose Assets
-    2. Creating Your Own Pose Library
-    3. Using the Provided Test File
-2. Configure Auto Lip Sync
-    1. Viseme Mapping
-    2. Audio
-    3. Frame Range
-    4. Target Action
-    5. Animation Settings
-3. Generate Lip Sync
-    1. Detected Transcript
-    2. Regenerating Lip Sync
-    3. Cancelling Generation
-4. Review and Edit the Animation
+1. [Prepare a Pose-Based Rig](https://github.com/atongsak/auto-lip-sync/wiki/How-to-Use#prepare-a-pose-based-rig)
+    1. [Understanding Pose Assets](https://github.com/atongsak/auto-lip-sync/wiki/How-to-Use/#understanding-pose-assets)
+    2. [Creating Your Own Pose Library](https://github.com/atongsak/auto-lip-sync/wiki/How-to-Use/#creating-your-own-pose-library)
+    3. [Using the Provided Test File](https://github.com/atongsak/auto-lip-sync/wiki/How-to-Use/#using-the-provided-test-file)
+2. [Configure Auto Lip Sync](https://github.com/atongsak/auto-lip-sync/wiki/How-to-Use/#configure-auto-lip-sync)
+    1. [Viseme Mapping](https://github.com/atongsak/auto-lip-sync/wiki/How-to-Use/#viseme-mapping)
+    2. [Audio](https://github.com/atongsak/auto-lip-sync/wiki/How-to-Use/#audio)
+    3. [Frame Range](https://github.com/atongsak/auto-lip-sync/wiki/How-to-Use/#frame-range)
+    4. [Target Action](https://github.com/atongsak/auto-lip-sync/wiki/How-to-Use/#target-action)
+    5. [Animation Settings](https://github.com/atongsak/auto-lip-sync/wiki/How-to-Use/#animation-settings)
+3. [Generate Lip Sync](https://github.com/atongsak/auto-lip-sync/wiki/How-to-Use/#generate-lip-sync)
+    1. [Detected Transcript](https://github.com/atongsak/auto-lip-sync/wiki/How-to-Use/#detected-transcript)
+    2. [Regenerating Lip Sync](https://github.com/atongsak/auto-lip-sync/wiki/How-to-Use/#regenerating-lip-sync)
+    3. [Cancelling Generation](https://github.com/atongsak/auto-lip-sync/wiki/How-to-Use/#cancelling-generation)
+4. [Refine the Animation](https://github.com/atongsak/auto-lip-sync/wiki/How-to-Use/#refine-the-animation)
 
 ## Prepare a Pose-Based Rig
 Once a target rig is specified in the add-on, the viseme mapping table becomes available in the Auto Lip Sync panel. The following sections explain how pose assets and visemes are used, what is required for a compatible rig, and how to use the provided test file.
@@ -101,7 +101,7 @@ To generate lip sync from a different dialogue track, select the new audio chann
 ### Cancelling Generation
 To cancel an ongoing lip sync generation process, press `ESC` or right click over the Blender window.
 
-## Review and Edit the Animation
+## Refine the Animation
 Auto Lip Sync is designed to provide a strong first pass of lip sync animation that animators can refine and build upon.
 
 A tested workflow is to push the generated lip sync action to the NLA Editor, then create additional animation layers on top of the lip sync. While Auto Lip Sync can produce accurate results, you may still want to adjust individual keyframes to better match the dialogue, timing, or performance.
