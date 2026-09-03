@@ -23,7 +23,7 @@ When generating lip sync, Auto Lip Sync first creates a transcript of the dialog
 
 In Auto Lip Sync, pose assets are used to represent the different mouth shapes (visemes) associated with speech.
 
-<img width="350" alt="Screenshot 2026-09-02 at 2 07 45 PM" src="https://github.com/user-attachments/assets/c04edca7-07cb-4e3b-9010-bddd84a0c74d"/>
+<img width="350" alt="Example of mouth poses for “er,” “ee,” and “oo.”" src="images/viseme_examples.png"/>
 
 _Example of mouth poses for “er,” “ee,” and “oo.”_
 
@@ -57,7 +57,7 @@ The file also includes a workspace configured for the lip sync workflow, with th
 
 The Video Sequencer and Action Editor are also configured to synchronize their visible ranges using **View > Sync Visible Range**. This allows you to scrub through the animation and audio together, making it easier to see which poses are being applied at each point in the dialogue.
 
-
+<img width="850" alt="Beta test file" src="images/beta_file.png"/>
 
 ## Configure Auto Lip Sync
 In this section, we’ll configure Auto Lip Sync and prepare it to generate lip sync animation.
@@ -67,10 +67,18 @@ After selecting a target rig, the viseme mapping table becomes available in the 
 
 A complete mapping is required for keyframe generation. Auto Lip Sync checks the mapping table for several potential issues, including missing pose assets, pose assets that do not belong to the selected character rig, and pose assets that do not contain the required bone data. 
 
+<img width="300" alt="Viseme mapping demo" src="images/mapping_demo.gif"/>
+
 ### Audio
 Add the audio file you want to process to the Video Sequence Editor. You can then select the corresponding audio channel in the Auto Lip Sync panel. 
 
 Make sure the target audio channel is unmuted, as muted channels aren’t displayed in the audio channel dropdown.
+<!-- 
+<video src="images/audio_demo.mov" controls width="640" height="360">
+  Your browser does not support the video tag.
+</video> -->
+
+<video controls preload="metadata" width="70%"> <source src="images/audio_demo.mov" type="video/mp4"> 
 
 ### Frame Range
 In the Output Properties tab, set the frame range to cover the portion of the timeline containing your target audio. Auto Lip Sync generates keyframes within the selected frame range.
