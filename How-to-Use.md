@@ -41,7 +41,7 @@ When creating mouth pose assets for a character rig, use the documentation for y
 > It's recommended to use the same set of pose bones for each mouth pose to ensure all relevant controls receive keyframes during Auto Lip Sync generation. Otherwise, some bones may inconsistently receive keyframes, causing existing animation on those bones to persist between poses and produce unexpected results.
 
 #### Helpful Resources
-The animation workflow that inspired Auto Lip Sync is based on Joey Carlino’s approach to lip syncing, in which pose assets are manually keyframed by ear. His videos provide a helpful introduction to this workflow, as well as character animation tips in Blender:
+Auto Lip Sync's animation workflow is partly inspired by Joey Carlino’s approach to lip syncing, in which pose assets are manually keyframed by ear. His videos provide a helpful introduction to this workflow, as well as character animation tips in Blender:
 
 * [How I animate my characters - Joey Carlino](https://youtu.be/d2W5YEZVV8w?si=miKTfzDLXslETrZC)
 * [Character animation for impatient people - Joey Carlino](https://youtu.be/GAIZkIfXXjQ?si=ecyUxwm2aohV9Kcj)
@@ -66,37 +66,40 @@ After selecting a target rig, the viseme mapping table becomes available in the 
 A complete mapping is required for keyframe generation. Auto Lip Sync checks the mapping table for several potential issues, including missing pose assets, pose assets that do not belong to the selected character rig, and pose assets that do not contain the required bone data. 
 
 ### Audio
-Add the audio file you want to process to the Video Sequence Editor. You can then select the corresponding audio channel in the Auto Lip Sync panel. 
+Add the audio file you want to process to the Video Sequence Editor. You can then select the corresponding audio channel in the Auto Lip Sync panel. Make sure the target audio channel is unmuted, as muted channels aren’t displayed in the audio channel dropdown.
 
-Make sure the target audio channel is unmuted, as muted channels aren’t displayed in the audio channel dropdown.
+The audio processed by Auto Lip Sync should contain clear English dialogue with minimal background noise for optimal results. When working with a song, it's recommended to isolate the vocals and run Auto Lip Sync on the vocal track only, while keeping the instrumental on a separate audio channel. I highly recommend using [Vocal Remover and Isolation](https://vocalremover.org) to do this.
+
+> [!NOTE] 
+> Keep in mind that WhisperX, the underlying ASR model used by Auto Lip Sync, is primarily designed for spoken dialogue rather than singing. As a result, sustained or elongated vocalizations in songs (ie: "oooh") may not be detected or keyframed accurately.
 
 ### Frame Range
 In the Output Properties tab, set the frame range to cover the portion of the timeline containing your target audio. Auto Lip Sync generates keyframes within the selected frame range.
 
 ### Target Action
-Under Insert Keyframes Into, you can choose where Auto Lip Sync should insert the generated keyframes.
-* Open Action inserts keyframes into the action currently open in the Action Editor
-* Choose Action allows you to select a specific action using the Target Action field
+Under **Insert Keyframes Into** in the Auto Lip Sync panel, you can choose where to insert generated keyframes.
+* **Open Action** inserts keyframes into the currently open action in the Action Editor
+* **Choose Action** allows you to select a specific action using the Target Action field
 
 ### Animation Settings
 The ASR Model Size determines which WhisperX model is used to transcribe the target audio. Smaller models process audio more quickly but may produce less accurate results, while larger models generally provide higher transcription quality at the cost of additional processing time. The tiny model is the fastest option, while large-v2 and turbo generally provide higher-quality results.
 
-You can also enable Clear Existing Keyframes to remove existing keyframes before generating new lip sync animation. This is particularly useful when replacing an existing lip sync animation with dialogue from a different audio track.
+You can also enable **Clear Existing Keyframes** to remove existing keyframes before generating new lip sync animation. This is particularly useful when replacing an existing lip sync animation with dialogue from a different audio track.
 
 Finally, you can specify how many frames the character's mouth should remain open between detected sounds before Auto Lip Sync inserts a closed-mouth viseme. A value of 8 frames has provided good results in testing.
 
 ## Generate Lip Sync
-Once the Auto Lip Sync panel shows no configuration errors, click Generate Keyframes to begin generating the lip sync animation.
+Once the Auto Lip Sync panel shows no configuration errors, click **Generate Keyframes** to begin generating the lip sync animation.
 
 The progress bar displays the current processing status. The first generation will take several minutes because Auto Lip Sync needs to initialize WhisperX and its other machine learning dependencies. Subsequent generations are typically faster once these libraries have been initialized.
 
 Once processing is complete, Auto Lip Sync generates a first-pass lip sync animation using the character’s predefined mouth poses.
 
 ### Detected Transcript
-Review the transcript in the Detected Transcript panel to evaluate how accurately your selected ASR model interpreted the dialogue. If the transcript contains significant errors, consider using a larger ASR model and generating the animation again.
+Review the transcript in the **Detected Transcript** panel to evaluate how accurately your selected ASR model interpreted the dialogue. If the transcript contains significant errors, consider using a larger ASR model and generating the animation again.
 
 ### Regenerating Lip Sync
-To generate lip sync from a different dialogue track, select the new audio channel and enable Clear Existing Keyframes. Auto Lip Sync will remove the previously generated lip sync keyframes and create a new set of keyframes for the selected dialogue.
+To generate lip sync from a different dialogue track, select the new audio channel and enable **Clear Existing Keyframes**. Auto Lip Sync will remove the previously generated lip sync keyframes and create a new set of keyframes for the selected dialogue.
 
 ### Cancelling Generation
 To cancel an ongoing lip sync generation process, press `ESC` or right click over the Blender window.
@@ -106,4 +109,4 @@ Auto Lip Sync is designed to provide a strong first pass of lip sync animation t
 
 A tested workflow is to push the generated lip sync action to the NLA Editor, then create additional animation layers on top of the lip sync. While Auto Lip Sync can produce accurate results, you may still want to adjust individual keyframes to better match the dialogue, timing, or performance.
 
-This workflow reflects Auto Lip Sync's goal: to reduce the amount of manual work required to create lip sync while providing a solid baseline that can be refined to achieve the desired performance and keep the character on model.
+This workflow reflects Auto Lip Sync's goal: to reduce the amount of manual work required to create lip sync while providing a solid first pass that can be refined to achieve the desired performance and keep the character on model.
