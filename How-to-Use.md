@@ -68,7 +68,9 @@ A complete mapping is required for keyframe generation. Auto Lip Sync checks the
 ### Audio
 Add the audio file you want to process to the Video Sequence Editor. You can then select the corresponding audio channel in the Auto Lip Sync panel. Make sure the target audio channel is unmuted, as muted channels aren’t displayed in the audio channel dropdown.
 
-The audio processed by Auto Lip Sync should contain clear English dialogue with minimal background noise for optimal results. When working with a song, it's recommended to isolate the vocals and run Auto Lip Sync on the vocal track only, while keeping the instrumental on a separate audio channel. I highly recommend using [Vocal Remover and Isolation](https://vocalremover.org) to do this.
+The audio processed by Auto Lip Sync should contain clear English dialogue with minimal background noise for optimal results. If you don't already have an audio clip you want to animate, [AnimAudios](https://www.animaudios.com) is a great place to look.
+
+When working with a song, it's recommended to isolate the vocals and run Auto Lip Sync on the vocal track only, while keeping the instrumental on a separate audio channel. I highly recommend using [Vocal Remover and Isolation](https://vocalremover.org) to do this.
 
 > [!NOTE] 
 > Keep in mind that WhisperX, the underlying ASR model used by Auto Lip Sync, is primarily designed for spoken dialogue rather than singing. As a result, sustained or elongated vocalizations in songs (ie: "oooh") may not be detected or keyframed accurately.
