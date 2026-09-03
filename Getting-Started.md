@@ -44,4 +44,4 @@ The Auto Lip Sync add-on contains three panels. The first is the Dependency Chec
 
 Once the dependency checker indicates that everything is installed correctly, we're ready to start using Auto Lip Sync.
 
-<img width="350" alt="Screenshot 2026-09-01 at 9 03 52 PM" src="https://github.com/user-attachments/assets/a9e4dad6-86fb-495a-89f5-09b8c231812a" />
+<img width="350" alt="Screenshot 2026-09-01 at 9 03 52 PM" src="images/dep_checker.png" />
