@@ -5,3 +5,5 @@ Auto Lip Sync is a Blender add-on that generates lip sync keyframes for pose-bas
 It uses [[WhisperX | https://github.com/m-bain/whisperX]] for audio transcription, [[Wav2Vec2-Large-960h-Lv60 | https://huggingface.co/facebook/wav2vec2-large-960h-lv60]] for forced alignment, and [[Phonemizer | https://github.com/bootphon/phonemizer]] with the [[eSpeak NG backend | https://github.com/espeak-ng/espeak-ng]] to convert detected speech to IPA phonemes.
 
 <img width="1293" height="589" alt="Screenshot 2026-09-01 at 8 28 51 PM" src="images/flowchart.png" />
+
+You can sign up to be a beta tester [[here | https://forms.gle/TZsuaDHjczbW3gob9]] and watch the video tutorial on [[YouTube | https://youtu.be/4jMvdkOsKDo]]. Once you've tried out the add-on, please feel free to share your thoughts in this [[feedback form | https://forms.gle/uxHNgHuaMAL6D7XA9]].
