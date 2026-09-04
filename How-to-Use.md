@@ -40,7 +40,7 @@ When creating mouth pose assets for a character rig, use the documentation for y
 > [!NOTE] 
 > It's recommended to use the same set of pose bones for each mouth pose to ensure all relevant controls receive keyframes during Auto Lip Sync generation. Otherwise, some bones may inconsistently receive keyframes, causing existing animation on those bones to persist between poses and produce unexpected results.
 
-#### Helpful Resources
+#### Helpful Pose Library Resources
 Auto Lip Sync's animation workflow is partly inspired by Joey Carlino’s approach to lip syncing, in which pose assets are manually keyframed by ear. His videos provide a helpful introduction to this workflow, as well as character animation tips in Blender:
 
 * [How I animate my characters - Joey Carlino](https://youtu.be/d2W5YEZVV8w?si=miKTfzDLXslETrZC)
@@ -112,3 +112,8 @@ Auto Lip Sync is designed to provide a strong first pass of lip sync animation t
 A tested workflow is to push the generated lip sync action to the NLA Editor, then create additional animation layers on top of the lip sync. While Auto Lip Sync can produce accurate results, you may still want to adjust individual keyframes to better match the dialogue, timing, or performance.
 
 This workflow reflects Auto Lip Sync's goal: to reduce the amount of manual work required to create lip sync while providing a solid first pass that can be refined to achieve the desired performance and keep the character on model.
+
+#### Helpful NLA Editor Resources
+
+* [Learn Blender's NLA editor in 3 minutes - TheDuckCow](https://www.youtube.com/watch?v=mfdufhaiKtI)
+* [Make your animation 10x better with LAYERS - Joey Carlino](https://www.youtube.com/watch?v=Vud9Ora9IwE&pp=0gcJCR0AztywvtLA)
